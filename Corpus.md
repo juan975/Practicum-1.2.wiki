@@ -11,9 +11,9 @@ Consiste en textos sin ninguna anotación lingüística. Se utilizan para entren
 Contiene textos en dos o más idiomas que están alineados entre sí. Se utilizan para el desarrollo de sistemas de traducción automática y para estudios comparativos entre idiomas.
 Corpus anotado semánticamente: Contiene textos en los que se ha añadido información semántica, como relaciones de sinonimia, hiperonimia, o información de sentido.
 
-### Procesamiento del lenguaje natural:
+## Procesamiento del lenguaje natural:
 Este se centra en el desarrollo de algoritmos y técnicas para que los computadores puedan entender y producir el lenguaje humano.
 
-### Lingüística computacional:
+## Lingüística computacional:
 Esta se ocupa de la aplicación practica de la teoría lingüística en la creación de herramientas y sistemas informáticos para el procesamiento del lenguaje natural.
 
