@@ -17,3 +17,10 @@ Este se centra en el desarrollo de algoritmos y técnicas para que los computado
 ## Lingüística computacional:
 Esta se ocupa de la aplicación practica de la teoría lingüística en la creación de herramientas y sistemas informáticos para el procesamiento del lenguaje natural.
 
+## Frases nominales
+Las frases nominales suelen contener las entidades y conceptos clave en un texto. Extraer estas frases puede ser útil para diversas tareas de procesamiento de lenguaje natural (NLP), como:
+
+Resumen de texto: Identificar los conceptos principales.
+Análisis de entidades: Extraer entidades como personas, organizaciones y lugares.
+Búsqueda de información: Mejorar la relevancia en motores de búsqueda.
+
