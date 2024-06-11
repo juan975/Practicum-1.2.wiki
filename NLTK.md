@@ -4,7 +4,7 @@ Es especialmente conocido por su amplia colección de corpus y recursos lingüí
 
 ## Natural Language Toolkit (NLTK)
 
-NLTK es una plataforma líder para crear programas Python para trabajar con datos del lenguaje humano. Proporciona interfaces fáciles de usar para [más de 50 corpus y recursos léxicos](https://www.nltk.org/nltk_data/) como WordNet, junto con un conjunto de bibliotecas de procesamiento de texto para clasificación, tokenización, derivación, etiquetado, análisis y razonamiento semántico, contenedores para bibliotecas de PNL de potencia industrial, y un [foro de discusión](https://groups.google.com/group/nltk-users) activo .
+NLTK es una plataforma líder para crear programas Python para trabajar con datos del lenguaje humano. Proporciona interfaces fáciles de usar para más de 50 corpus y recursos léxicos como WordNet, junto con un conjunto de bibliotecas de procesamiento de texto para clasificación, tokenización, derivación, etiquetado, análisis y razonamiento semántico, contenedores para bibliotecas de PNL de potencia industrial, y un foro de discusión activo .
 
 ## Algunas cosas simples que puedes hacer con NLTK
 Tokenizar y etiquetar algún texto:
