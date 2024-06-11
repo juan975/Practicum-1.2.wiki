@@ -7,12 +7,12 @@ spaCy proporciona una variedad de anotaciones lingüísticas para brindarle info
 
 Una vez que haya descargado e instalado una canalización entrenada, puede cargarla a través de spacy.load. Esto devolverá un Languageobjeto que contiene todos los componentes y datos necesarios para procesar el texto. Generalmente lo llamamos nlp. Llamar al nlpobjeto en una cadena de texto devolverá un procesado Doc:
 
-'import spacy
+<import spacy
 
 nlp = spacy.load("en_core_web_sm")
 doc = nlp("Apple is looking at buying U.K. startup for $1 billion")
 for token in doc:
-    print(token.text, token.pos_, token.dep_)'
+    print(token.text, token.pos_, token.dep_)>
 
 
 ### Tokenización
