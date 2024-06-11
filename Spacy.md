@@ -15,6 +15,12 @@ for token in doc:
     print(token.text, token.pos_, token.dep_)>
 
 
+```python
+def hola_mundo():
+    print("Hola, mundo!")
+
+hola_mundo()
+
 ### Tokenización
 Durante el procesamiento, spaCy primero tokeniza el texto, es decir, lo segmenta en palabras, puntuación, etc. Esto se hace aplicando reglas específicas de cada idioma.
 `import spacy
