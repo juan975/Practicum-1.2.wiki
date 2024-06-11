@@ -9,7 +9,7 @@ NLTK es una plataforma líder para crear programas Python para trabajar con dato
 ## Algunas cosas simples que puedes hacer con NLTK
 Tokenizar y etiquetar algún texto:
 
-´´´python
+```python
 import nltk
 sentence = """At eight o'clock on Thursday morning
 ... Arthur didn't feel very good."""
@@ -21,10 +21,10 @@ tagged = nltk.pos_tag(tokens)
 tagged[0:6]
 [('At', 'IN'), ('eight', 'CD'), ("o'clock", 'JJ'), ('on', 'IN'),
 ('Thursday', 'NNP'), ('morning', 'NN')]
-´´´
+```
 
 Identificar entidades nombradas:
-´´´python
+```python
 entities = nltk.chunk.ne_chunk(tagged)
 entities
 Tree('S', [('At', 'IN'), ('eight', 'CD'), ("o'clock", 'JJ'),
@@ -32,11 +32,11 @@ Tree('S', [('At', 'IN'), ('eight', 'CD'), ("o'clock", 'JJ'),
        Tree('PERSON', [('Arthur', 'NNP')]),
            ('did', 'VBD'), ("n't", 'RB'), ('feel', 'VB'),
            ('very', 'RB'), ('good', 'JJ'), ('.', '.')])
-´´´
+```
 
 Mostrar un árbol de análisis:
-´´´python
+```python
 from nltk.corpus import treebank
 t = treebank.parsed_sents('wsj_0001.mrg')[0]
 t.draw()
-´´´
+```
