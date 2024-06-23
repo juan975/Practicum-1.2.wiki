@@ -11,6 +11,23 @@ Mongo almacena los codumentos en colecciones los cuales son los equivalentes a l
 
 ### Crea una coleccion:
 `db.createCollection('NombreColeccion')`
+`db.createCollection('clients')`
 
 ### Mostrar colecciones:
 `show collections`
+
+### Insertar registro:
+`db.clients.insert(documentoJSON)`
+`db.clients.insert({"Name": "Jhon Wick", "age": 42, "Adress": {"Street": "Pablo Alto St", "Numbre": 9}})`
+
+### Consultar coleecion:
+`db.clients.find()`
+si se le agrega al final de la consulta el método `.pretty` muestra la coleccion con un mejor formato
+Para generar una consulta más específica se le coloca e parametro a tomar en cuenta dentro del método find
+`db.clients.find({"age": 42})`
+
+### Actualizar ragistros de la collecion 
+db.clients.update({"age": 42}, {$set: {"age": 42}})
+
+### Elmiminar un registro de una coleccion
+`db.clients.deleteOne({"Name": "Jhon Wick"})`
