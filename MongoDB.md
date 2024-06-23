@@ -4,13 +4,13 @@ Mongo almacena los codumentos en colecciones los cuales son los equivalentes a l
 
 Comandos
 Seleccionar un bd o crear una bd:
-´use NombreBD´
+`use NombreBD`
 
 Saber en que bd estamos:
-´db´
+`db`
 
 Crea una coleccion:
-´db.createCollection('NombreColeccion')´
+`db.createCollection('NombreColeccion')`
 
 mostrar colecciones:
-´show collections´
+`show collections`
