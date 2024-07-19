@@ -1,4 +1,4 @@
-Para almacenar la información que se obtuvo del procesamiento de datos, se prefirio el uso de una base de datos no relacional, para lo cual se opto por el uso de MongoDB. MongoDB es una base de datos NoSQL de código abierto. Como base de datos no relacional, puede procesar datos estructurados, semiestructurados y no estructurados. Utiliza un modelo de datos no relacional orientado a documentos y un lenguaje de consulta no estructurado.
+Para almacenar la información que se obtuvo del procesamiento de discursos, se prefirio el uso de una base de datos no relacional, para lo cual se opto por el uso de MongoDB. MongoDB es una base de datos NoSQL de código abierto. Como base de datos no relacional, puede procesar datos estructurados, semiestructurados y no estructurados. Utiliza un modelo de datos no relacional orientado a documentos y un lenguaje de consulta no estructurado.
 
 Dentro de MongoDB, se creó una colección específica para almacenar los datos procesados por el script. Los datos se guardaron en formato JSON, permitiendo una estructura flexible y una fácil manipulación.
 
