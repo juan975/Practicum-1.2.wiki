@@ -14,13 +14,6 @@ Para instalar MongoDB sigue estos pasos:
    - Durante la instalación, asegúrate de seleccionar la opción "Complete" para una instalación completa.
    - También puedes optar por instalar MongoDB como un servicio de Windows, lo que permitirá que MongoDB se ejecute automáticamente al iniciar el sistema.
 
-3. **Configurar las Variables de Entorno**:
-   - Añade la ruta de MongoDB (por ejemplo, `C:\Program Files\MongoDB\Server\{version}\bin`) a las variables de entorno del sistema para que puedas ejecutar comandos de MongoDB desde cualquier terminal.
-
-4. **Verificar la Instalación**:
-   - Abre una ventana de terminal (cmd o PowerShell) y escribe `mongod` para iniciar el servidor de MongoDB.
-   - En otra ventana de terminal, escribe `mongo` para abrir la interfaz de línea de comandos de MongoDB y verificar que todo esté funcionando correctamente.
-
 #### Instalación de MongoDB Compass
 
 MongoDB Compass es una interfaz gráfica que permite explorar y manipular datos en MongoDB de manera intuitiva.
@@ -41,6 +34,6 @@ MongoDB Compass es una interfaz gráfica que permite explorar y manipular datos 
 
 2. **Crear una Base de Datos y una Colección**:
    - Haz clic en el botón "Create Database".
-   - Ingresa un nombre para tu base de datos (por ejemplo, `mydatabase`) y un nombre para tu primera colección (por ejemplo, `mycollection`).
+   - Ingresa un nombre para tu base de datos (`Practicum`) y un nombre para tu primera colección (`frases_nominales`).
 
 
