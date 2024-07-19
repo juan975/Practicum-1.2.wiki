@@ -10,7 +10,7 @@ Para utilizar Superset, se leyó la [documentación oficial](https://superset.ap
 Pasos para Inicializar Superset
 ### Instalar Docker:
 
-Asegúrate de tener Docker instalado en tu sistema. Puedes descargarlo e instalarlo desde aquí.
+Asegúrate de tener Docker instalado en tu sistema. Puedes descargarlo e instalarlo desde [aquí](https://www.docker.com/).
 
 ### Clonar el Repositorio de Superset:
 
