@@ -2,4 +2,3 @@ Debido a que Superset trbaja con Bases de datos relacionales, el uso de MongoDB 
 
 ## Instalar MySQL
 * MySQL Community Server enlace [aquí](https://dev.mysql.com/downloads/mysql/)
-* MySQL Workbench enlace [aquí](https://rebrand.ly/dthdj24)
