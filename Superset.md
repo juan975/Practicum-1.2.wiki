@@ -29,5 +29,11 @@ Asegúrate de tener Docker instalado en tu sistema. Puedes descargarlo e instala
 
 Una vez completada la inicialización, Superset estará disponible en http://localhost:8088.
 
+### Inicia sesión en Superset
+
+Para ingresar introduce las siguientes credenciales:
+`Username: admin
+Password: admin`
+
 Estos pasos te permitirán tener Apache Superset funcionando localmente, listo para explorar y visualizar tus datos de procesamiento de lenguaje natural.
 
