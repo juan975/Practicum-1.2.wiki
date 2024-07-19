@@ -15,16 +15,19 @@ Asegúrate de tener Docker instalado en tu sistema. Puedes descargarlo e instala
 ### Clonar el Repositorio de Superset:
 
 * Clona el repositorio oficial de Superset utilizando el siguiente comando:
+
 `git clone https://github.com/apache/superset.git`
 
 ### Navegar al Directorio de Superset:
 
 * Dirígete al directorio clonado:
+
 `cd superset`
 
 ### Levantar los Contenedores con Docker Compose:
 
 * Usa Docker Compose para levantar los servicios necesarios:
+
 `docker compose -f docker-compose-image-tag.yml up`
 
 Una vez completada la inicialización, Superset estará disponible en http://localhost:8088.
@@ -32,7 +35,9 @@ Una vez completada la inicialización, Superset estará disponible en http://loc
 ### Inicia sesión en Superset
 
 * Para ingresar introduce las siguientes credenciales:
+
 `Username: admin`
+
 `Password: admin`
 
 Estos pasos te permitirán tener Apache Superset funcionando localmente, listo para explorar y visualizar tus datos de procesamiento de lenguaje natural.
