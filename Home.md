@@ -42,10 +42,10 @@ Para la visualización de los datos, se implementó un dashboard interactivo uti
 
 ## Librerías y Herramientas Utilizadas
 
-- **[Spacy](Apache-Superset.md):** Herramienta avanzada para el procesamiento de lenguaje natural.
-- **[Scikit-learn](https://scikit-learn.org/):** Librería para aprendizaje automático en Python.
-- **[NLTK](https://www.nltk.org/):** Toolkit para el procesamiento de lenguaje natural.
-- **[MySQL](https://www.mysql.com/):** Sistema de gestión de bases de datos relacional.
-- **[MongoDB](https://www.mongodb.com/):** Base de datos NoSQL orientada a documentos.
-- **[Apache Superset](https://superset.apache.org/):** Plataforma de visualización de datos.
+- **[Spacy](Spacy):** Herramienta avanzada para el procesamiento de lenguaje natural.
+- **[Scikit-learn](Scikit-learn):** Librería para aprendizaje automático en Python.
+- **[NLTK](NLTK):** Toolkit para el procesamiento de lenguaje natural.
+- **[MySQL](MySQL):** Sistema de gestión de bases de datos relacional.
+- **[MongoDB](MongoDB):** Base de datos NoSQL orientada a documentos.
+- **[Apache Superset](Apache-Superset):** Plataforma de visualización de datos.
 
