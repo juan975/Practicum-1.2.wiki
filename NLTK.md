@@ -1,6 +1,6 @@
 ![](https://miro.medium.com/v2/resize:fit:1400/1*-dNH8WI8Oy3etClaRvRCgw.png)
 
-Es especialmente conocido por su amplia colección de corpus y recursos lingüísticos. Ofrece acceso a una variedad de corpus etiquetados y recursos léxicos que pueden ser útiles para tareas de procesamiento de lenguaje natural, como análisis de sentimientos, clasificación de texto, y más. Además, NLTK proporciona herramientas para el procesamiento de texto, tokenización, análisis gramatical, entre otros.
+Es especialmente conocido por su amplia colección de corpus y recursos lingüísticos. Ofrece acceso a una variedad de corpus etiquetados y recursos léxicos que pueden ser útiles para tareas de procesamiento de lenguaje natural, como análisis de sentimientos, clasificación de texto, y más. Además, [NLTK](https://www.nltk.org/) proporciona herramientas para el procesamiento de texto, tokenización, análisis gramatical, entre otros.
 
 ## Natural Language Toolkit (NLTK)
 
