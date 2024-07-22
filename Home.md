@@ -42,7 +42,7 @@ Para la visualización de los datos, se implementó un dashboard interactivo uti
 
 ## Librerías y Herramientas Utilizadas
 
-- **[Spacy](https://spacy.io/):** Herramienta avanzada para el procesamiento de lenguaje natural.
+- **[Spacy](Apache-Superset.md):** Herramienta avanzada para el procesamiento de lenguaje natural.
 - **[Scikit-learn](https://scikit-learn.org/):** Librería para aprendizaje automático en Python.
 - **[NLTK](https://www.nltk.org/):** Toolkit para el procesamiento de lenguaje natural.
 - **[MySQL](https://www.mysql.com/):** Sistema de gestión de bases de datos relacional.
