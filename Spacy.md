@@ -1,5 +1,5 @@
 ![](https://bdcv.hypotheses.org/files/2024/01/spacy_logo.jpg)
-Proporciona funcionalidades avanzadas para el procesamiento de texto, incluyendo el manejo de corpus. Puede cargar y procesar grandes cantidades de texto de manera eficiente, lo que lo hace útil para trabajar con corpus extensos. Además, SpaCy ofrece modelos pre-entrenados en diversos idiomas que pueden ser útiles para analizar corpus en diferentes lenguajes.
+Proporciona funcionalidades avanzadas para el procesamiento de texto, incluyendo el manejo de corpus. Puede cargar y procesar grandes cantidades de texto de manera eficiente, lo que lo hace útil para trabajar con corpus extensos. Además, [SpaCy](https://spacy.io/) ofrece modelos pre-entrenados en diversos idiomas que pueden ser útiles para analizar corpus en diferentes lenguajes.
 
 ## Anotaciones Lingüísticas
 spaCy proporciona una variedad de anotaciones lingüísticas para brindarle información sobre la estructura gramatical de un texto . Esto incluye los tipos de palabras, como las partes del discurso, y cómo se relacionan las palabras entre sí. Por ejemplo, si estás analizando texto, hace una gran diferencia si un sustantivo es el sujeto de una oración o el objeto, o si "google" se usa como verbo o se refiere al sitio web o a la empresa de una manera específica. contexto.
